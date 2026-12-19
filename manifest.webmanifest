@@ -1,0 +1,25 @@
+{
+  "id": "./",
+  "start_url": "./",
+  "scope": "./",
+  "name": "BBIBBI · 跟 IU 学韩语",
+  "short_name": "BBIBBI",
+  "display": "standalone",
+  "lang": "zh-CN",
+  "background_color": "#f8f7ef",
+  "theme_color": "#ffdc42",
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ]
+}

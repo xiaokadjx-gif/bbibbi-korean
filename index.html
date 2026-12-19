@@ -81,6 +81,18 @@ label{cursor:pointer;font-size:14px}
 #options button:not(:disabled):hover{background:#fff0b7}
 #answer button{border-color:#d5bd5d;background:#ffefb0}
 </style>
+<link rel="manifest" href="./manifest.webmanifest">
+<link rel="apple-touch-icon" href="./icon-180.png">
+<link rel="icon" type="image/png" href="./icon-192.png">
+<meta name="theme-color" content="#ffdc42">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="BBIBBI">
+<script>
+if ('serviceWorker' in navigator && location.protocol === 'https:') {
+  navigator.serviceWorker.register('./sw.js').catch(console.error);
+}
+</script>
 </head>
 <body><main>
 <header><h1><b class="logo">BBIBBI</b> 跟 IU 学韩语</h1><nav id="days"></nav></header>
